@@ -8,7 +8,7 @@
 
   // Your web app's Firebase configuration
   const firebaseConfig = {
-    apiKey: "AIzaSyA3Ania7ccuv3A_xIXqdMquDRlVgqeduSk",
+    apiKey: "",
     authDomain: "nativegoods20.firebaseapp.com",
     projectId: "nativegoods20",
     storageBucket: "nativegoods20.firebasestorage.app",
